@@ -1,0 +1,5 @@
+key,distinct_groups,repeated_groups,records_in_repeated,excess_rows,mixed_groups,records_in_mixed
+exact,24000,0,0,0,0,0
+excluding_id,23973,27,54,27,0,0
+all_inputs,23957,40,83,43,16,35
+financial_inputs,23369,110,741,631,66,613

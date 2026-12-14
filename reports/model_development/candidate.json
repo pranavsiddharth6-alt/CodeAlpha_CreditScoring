@@ -1,0 +1,25 @@
+{
+  "model_family": "forest",
+  "feature_configuration": "B",
+  "preprocessing": "tree",
+  "hyperparameters": {
+    "class_weight": null,
+    "max_depth": 10,
+    "max_features": "sqrt",
+    "max_samples": 0.5,
+    "min_samples_leaf": 10,
+    "n_estimators": 100,
+    "n_jobs": 1,
+    "random_state": 42
+  },
+  "proposed_threshold": 0.3137497667775002,
+  "selection_metric": "mean fold average precision",
+  "random_seed": 42,
+  "validation": "5 shuffled stratified financial-group folds on 24,000 training rows; pooled OOF max-F1 cutoff; highest cutoff breaks ties",
+  "versions": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  }
+}

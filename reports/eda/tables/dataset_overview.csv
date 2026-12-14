@@ -1,0 +1,26 @@
+feature,role,dtype,missing,unique
+ID,identifier,int64,0,24000
+LIMIT_BAL,measurement,int64,0,81
+SEX,categorical code,int64,0,2
+EDUCATION,categorical code,int64,0,7
+MARRIAGE,categorical code,int64,0,4
+AGE,measurement,int64,0,56
+PAY_0,categorical code,int64,0,11
+PAY_2,categorical code,int64,0,11
+PAY_3,categorical code,int64,0,11
+PAY_4,categorical code,int64,0,11
+PAY_5,categorical code,int64,0,9
+PAY_6,categorical code,int64,0,10
+BILL_AMT1,measurement,int64,0,18755
+BILL_AMT2,measurement,int64,0,18398
+BILL_AMT3,measurement,int64,0,18109
+BILL_AMT4,measurement,int64,0,17749
+BILL_AMT5,measurement,int64,0,17361
+BILL_AMT6,measurement,int64,0,17017
+PAY_AMT1,measurement,int64,0,6939
+PAY_AMT2,measurement,int64,0,6874
+PAY_AMT3,measurement,int64,0,6553
+PAY_AMT4,measurement,int64,0,6065
+PAY_AMT5,measurement,int64,0,5986
+PAY_AMT6,measurement,int64,0,6022
+default payment next month,binary outcome,int64,0,2
